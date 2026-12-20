@@ -2,7 +2,7 @@ namespace linalg_qr;
 
 import std;
 import math;
-import .internal.core;
+import .internal.linalg_qr_core;
 
 struct QrFactor {
     ok:        bool    = false,
@@ -48,6 +48,6 @@ fn decompose_qr(a: const f64[:], m: i64, n: i64) -> QrFactor {
             for r in 0..m { v[r * n + j] -= dot * out.q[r * n + k]; }
         }
     }
-    out.ortho_err = core::ortho_error(out.q[..], m, n);
+    out.ortho_err = linalg_qr_core::ortho_error(out.q[..], m, n);
     return out;
 }
