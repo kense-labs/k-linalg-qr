@@ -1,6 +1,6 @@
 package {
     name = "linalg_qr"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1607 K 正交分解 (科学计算与智能 / 线性代数)"
