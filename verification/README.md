@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `4cfb62ba7f15cf0e02ba66b8caf4dbbabd680517`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `c304c82c35c57a05b4c93be62659cc6c4ac7dccf`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为改进型 Gram-Schmidt 正交三角分解 A=QR，检验列满秩并计算正交性与重构误差。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 9 个，为假的有 15 个。
 - 输入边界为行数 m、列数 n 与满秩/秩亏矩阵共 32 组状态。

@@ -1,6 +1,6 @@
 # k-linalg-qr
 
-K1607 · 正交分解 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1607 · 正交分解 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 改进型 Gram-Schmidt 正交三角分解 A=QR，检验列满秩并计算正交性与重构误差。
 
@@ -11,7 +11,7 @@ K1607 · 正交分解 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import linalg_qr;`：
 
 ```sh
-k add kense-labs/k-linalg-qr --version "^0.1.0"
+k add kense-labs/k-linalg-qr --version "^0.1.1"
 k lock
 k audit
 ```
